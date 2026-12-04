@@ -1,6 +1,8 @@
 # Embedded Systems Coursework
 
 This repository contains a small robot project developed for the embedded systems coursework at Heriot-Watt University.
+This droid inspired from Star-Wars is named Q3-T1.
+Programmed with an ATMega328P, it is able to move around, light its eyes, make sounds or write text on its screen. You can even pet it or change its behaviour with NFC card.
 
 ## Code
 
