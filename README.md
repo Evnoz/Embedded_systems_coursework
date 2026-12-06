@@ -19,4 +19,4 @@ The circuit schematic is available in `Schematic_Embedded_Systems_mini_project.p
 
 ## Video
 
-[project demo](https://www.youtube.com/watch?v=nE23-lta3Gk)
+[project demo](https://youtu.be/qQyidy6SB7s)
